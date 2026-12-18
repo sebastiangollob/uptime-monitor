@@ -3,9 +3,6 @@ owner: sebastiangollob
 repo: uptime-monitor
 
 sites:
-  - name: Worker
-    url: $WORKER_URL
-    slug: worker
   - name: Mailserver
     url: $MAIL_SERVER_URL
     slug: mailserver
