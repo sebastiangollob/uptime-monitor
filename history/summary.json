@@ -1,28 +1,5 @@
 [
   {
-    "name": "Worker",
-    "url": "$WORKER_URL",
-    "icon": "https://icons.duckduckgo.com/ip3/null.ico",
-    "slug": "worker",
-    "status": "up",
-    "uptime": "99.41%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.41%",
-    "time": 988,
-    "timeDay": 702,
-    "timeWeek": 857,
-    "timeMonth": 913,
-    "timeYear": 988,
-    "dailyMinutesDown": {
-      "2026-08-05": 462,
-      "2026-08-28": 64,
-      "2026-08-27": 454,
-      "2026-11-05": 355
-    }
-  },
-  {
     "name": "Mailserver",
     "url": "$MAIL_SERVER_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
@@ -34,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 398,
-    "timeDay": 320,
-    "timeWeek": 366,
-    "timeMonth": 395,
+    "timeDay": 323,
+    "timeWeek": 367,
+    "timeMonth": 393,
     "timeYear": 398,
     "dailyMinutesDown": {}
   },
@@ -53,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 111,
     "timeDay": 91,
-    "timeWeek": 107,
+    "timeWeek": 109,
     "timeMonth": 115,
     "timeYear": 111,
     "dailyMinutesDown": {}
